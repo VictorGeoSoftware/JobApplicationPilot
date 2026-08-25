@@ -36,8 +36,8 @@
 #### Post 1 — Text post (original)
 - **Status:** [ ] Draft · [ ] Published
 - **Hook:**
-  > "I shipped an AI assistant at Volvo Group in under 3 months. Here's exactly how we built it — and what I'd do differently."
-- **Content:** Brief breakdown of AVA — React + n8n + MCP stack, what worked, one honest lesson learned.
+  > "I took an AI assistant from idea to proof of concept at Volvo Group in under 3 months. Here's how we built it — and what I'd do differently."
+- **Content:** Brief breakdown of the AVA proof of concept — React + n8n + MCP stack, what worked, one honest lesson learned.
 - **Hashtags:** `#AI` `#SoftwareEngineering` `#MCP`
 
 ---

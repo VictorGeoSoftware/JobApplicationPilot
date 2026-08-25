@@ -18,6 +18,7 @@ Software engineer with main expertise on Android projects, and also bringing som
 - Test driven development with Junit5 and MockK. UI testing with Cucumber and Espresso.
 - Developing modular app, aligned with Android Clean Architecture principles, using Jetpack Compose (view and navigation) and MVVM.
 - Lead and mentor internship colleagues in their very first steps.
+- Developed the AVA AI Assistant from idea to proof of concept (not production), integrating a React/TypeScript interface, Azure AD authentication, n8n agent orchestration with Qwen3-32b and conversation memory, and MCP tools for internal data access.
 
 ### Volvo Cars | Senior Android Engineer
 *2019 - 2024*

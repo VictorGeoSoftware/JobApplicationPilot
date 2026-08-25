@@ -16,7 +16,8 @@
   "highlights": [
     "Built and evolved flagship mobile products for Volvo Cars used by millions of users.",
     "Led Android architecture modernization with Jetpack Compose, modular design, and robust CI/CD.",
-    "Delivered AI-assisted engineering workflows while maintaining strict quality and testing standards."
+    "Delivered AI-assisted engineering workflows while maintaining strict quality and testing standards.",
+    "Developed the AVA AI Assistant from idea to proof of concept; it was not deployed to a production environment."
   ],
   "skills": [
     "Android", "Kotlin", "Java", "Jetpack Compose", "MVVM", "Clean Architecture", "Kotlin Multiplatform",
