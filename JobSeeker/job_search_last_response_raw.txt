@@ -17,7 +17,7 @@
         "production deployments"
       ],
       "direct_link": "http://job-boards.greenhouse.io/remotecom/jobs/7774935003",
-      "why_match": "This is the clearest high-fit role in the dataset: it explicitly centers on designing, building, and deploying AI-powered solutions for customers, which maps closely to Victor’s 0→production AI assistant delivery, MCP/agent orchestration, backend integrations, and ability to translate messy business requirements into shipped systems.",
+      "why_match": "This is the clearest high-fit role in the dataset: it explicitly centers on designing, building, and deploying AI-powered solutions for customers, which maps closely to Victor’s idea-to-proof-of-concept AI assistant delivery, MCP/agent orchestration, backend integrations, and ability to translate messy business requirements into working demonstrations.",
       "confidence": "High",
       "clearance_status": "Not specified"
     },
@@ -193,10 +193,10 @@
     }
   ],
   "profile_strengthening": [
-    "1) Build and publish one FDE-style flagship case study within 2 weeks: package Victor’s Volvo AI assistant work as a customer-deployment narrative with problem framing, stakeholder constraints, architecture, rollout, and measurable outcome. Priority is to show not just AI coding, but forward-deployed behavior: ambiguous requirements, systems integration, production hardening, and business adoption.",
+    "1) Build and publish one FDE-style flagship case study within 2 weeks: package Victor’s Volvo AI assistant work as a proof-of-concept narrative with problem framing, stakeholder constraints, architecture, demonstration, and lessons learned. Priority is to show not just AI coding, but applied engineering behavior: ambiguous requirements, systems integration, validation, and stakeholder feedback.",
     "2) Harden Python into independent evidence over the next 30 days: ship a small but polished Python service that includes FastAPI, async I/O, test coverage, evaluation harnesses for LLM outputs, and one RAG or tool-calling workflow. Many AI-first roles still default to Python as the expected implementation language; Victor needs proof he can design and debug production Python without leaning primarily on AI assistance.",
     "3) Harden TypeScript into independent full-stack depth over the next 30 days: build a TypeScript-first integration product using Next.js, server actions/API routes, typed SDK integration, background jobs, and automated tests. Make the repo visibly idiomatic and well-structured. This closes a recurring credibility gap for solutions/FDE roles that expect fast customer prototyping in TS/React environments.",
-    "4) Reposition the CV and LinkedIn headline toward 'Senior Software Engineer / Forward Deployed Engineer / Applied AI Engineer' rather than primarily Android. Lead with Kotlin/backend/AI-agent delivery, customer-facing solution building, integrations, OAuth, automation, and 0→production speed. Android should remain a strength signal, but not the headline identity for the target market.",
+    "4) Reposition the CV and LinkedIn headline toward 'Senior Software Engineer / Forward Deployed Engineer / Applied AI Engineer' rather than primarily Android. Lead with Kotlin/backend/AI-agent delivery, stakeholder-facing proof-of-concept building, integrations, OAuth, automation, and fast idea-to-demonstration execution. Android should remain a strength signal, but not the headline identity for the target market.",
     "5) Add defense-domain credibility with one concrete portfolio artifact and one study track: create a small demo around situational-awareness, secure field data sync, or edge-to-cloud event processing, then study NATO/STANAG-adjacent terminology, secure communications basics, geospatial/C2 vocabulary, and software assurance concepts. Defense employers often filter for domain fluency before stack match.",
     "6) Prepare for structural blockers in defense: explicitly note EU location, willingness for background screening, and interest in security-sensitive work, but avoid overstating clearance readiness. Where listings are ambiguous, prioritize European defense-AI firms over US defense contractors, because citizenship/export-control restrictions are a recurring blocker in the evidence set."
   ],

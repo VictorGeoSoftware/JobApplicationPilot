@@ -5,6 +5,11 @@
     "response": "One of my most complex projects was architecting an Android diagnostic library for vehicle communication protocols while keeping it reusable across multiple applications. The challenge was balancing hardware-level constraints, clean architecture boundaries, and testability. I decomposed the implementation into domain-driven modules, introduced contract tests early, and iterated with backend and QA stakeholders to validate assumptions quickly."
   },
   {
+    "key": "kotlin_dotnet_to_java_transferability",
+    "description": "How Kotlin/.NET experience transfers to a Java/Spring production environment (drafted after Benifex feedback, Sep 2026)",
+    "response": "My recent backend work has been in Kotlin and .NET, but both target the same engineering fundamentals as Java/Spring: Kotlin is a JVM language, interoperable with Java, and I write it daily against the same ecosystem (Maven/Gradle, JUnit, Spring-style DI patterns). My .NET work covered the same backend concerns — REST API design, dependency injection, testing, deployment. Where I'd transfer this directly to Java/Spring Boot: clean architecture and use-case boundaries, contract-first API design, TDD with JUnit5/MockK-style tooling, and CI/CD discipline. Framework syntax is the fast part to refresh; architecture and production judgement are what I've been practicing for 10+ years."
+  },
+  {
     "key": "best_project",
     "description": "What are you the most proud of (feature/app)?",
     "response": "One of the features I'm proud the most is an Android Library for decoding UDP message packages that were coming from a P-Can device (industrial realm), into an Android App listening to these packages stream, throughout a Flask web service installed on my local computer. It was technically complicated, but, also, was the first impacting project that I built supported by AI, in this case LLM Claude 3.7 (this was on summer 2025). I had a lot of fun and learnt a lot back then! :)"

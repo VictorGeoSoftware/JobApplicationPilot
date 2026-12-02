@@ -38,5 +38,6 @@ dist/
 .backend.log
 .backend.pid
 
-# Local data (personal question log)
+# Local data (personal question log & personal docs/CVs/shortlists)
 questions.json
+/docs/

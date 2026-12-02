@@ -2,26 +2,81 @@
   "fullName": "Victor Palma Carrasco",
   "headline": "Senior Software Engineer | AI-Augmented Engineering | Android, Backend, Blockchain",
   "email": "vpalmacarrasco@gmail.com",
-  "phone": "+46 072 650 1186",
+  "phone": "+46726051186",
   "location": "Uddevalla, Sweden",
   "linkedin": "https://www.linkedin.com/in/victor-palma-carrasco-a884ba57/",
   "github": "https://github.com/VictorGeoSoftware",
   "website": "",
   "portfolio": "",
   "yearsExperience": "10+",
-  "salaryExpectations": "",
+  "salaryExpectations": "65,000-75,000 SEK/month (stated to Benifex, Aug 2026)",
   "noticePeriod": "",
   "workAuthorization": "Authorized to work in Sweden and the EU",
   "summary": "Senior Software Engineer with 10+ years delivering production systems across mobile, backend, and platform engineering. Strong background in Android, clean architecture, TDD, and AI-augmented engineering workflows.",
   "highlights": [
     "Built and evolved flagship mobile products for Volvo Cars used by millions of users.",
+    "Used Volvo Cars' in-house feature-flag and A/B-testing platform, spanning web frontend, backend services and iOS/Android apps consuming the backend API (confirmed 2026-11-13).",
     "Led Android architecture modernization with Jetpack Compose, modular design, and robust CI/CD.",
     "Delivered AI-assisted engineering workflows while maintaining strict quality and testing standards.",
-    "Developed the AVA AI Assistant from idea to proof of concept; it was not deployed to a production environment."
+    "Developed the AVA AI Assistant from idea to proof of concept; it was not deployed to a production environment.",
+    "Completed one end-to-end Android integration of a provided TensorFlow model for camera-based road-sign recognition."
   ],
   "skills": [
     "Android", "Kotlin", "Java", "Jetpack Compose", "MVVM", "Clean Architecture", "Kotlin Multiplatform",
-    "Node.js", "JavaScript", "TypeScript", "Solidity", "TDD", "JUnit5", "MockK", "Espresso", "Cucumber"
+    "TensorFlow (Android integration)", "On-device ML integration", "Computer vision integration", "YOLO (project exposure)", "Google Cloud ML tooling (project exposure)",
+    "Node.js", "JavaScript", "TypeScript", "React", "Next.js", "Vercel", ".NET", "Docker", "Solidity",
+    "TDD", "JUnit5", "MockK", "Espresso", "Cucumber", "Feature flags", "A/B testing (in-house platform at Volvo Cars)"
+  ],
+  "skillsGapsAcknowledged": [
+    "Java/Spring Boot not used hands-on since 2019 (recent backend: Kotlin + .NET) — always proactively frame transferability, see customResponses:kotlin_dotnet_to_java_transferability",
+    "No professional Angular experience — position React/TS as recent and Angular as fast to pick up given framework fluency",
+    "Headline AI project (AVA) reached PoC, not production — pair it with production examples (Volvo Cars app, PCAN diagnostic library) and state measurable outcomes when possible",
+    "TensorFlow/on-device ML experience comes from one Android project integrating a provided model; do not imply repeated ML delivery or independent model training"
+  ],
+  "additionalExperience": [
+    "Completed one end-to-end Android integration of a provided TensorFlow model for camera-based road-sign recognition using live camera input. The model artifact was prepared through a workflow involving YOLO and Google Cloud ML tooling. Scope was Android inference integration, not independent model training; the original project is not currently available."
+  ],
+  "projectEvidence": [
+    {
+      "project": "In-house feature-flag and A/B-testing platform",
+      "context": "Volvo Cars",
+      "evidence": "Victor confirmed that he used feature flags and A/B testing at Volvo Cars through an in-house platform spanning a web frontend, backend services, and both iOS and Android apps consuming the backend API.",
+      "stack": ["Feature flags", "A/B testing", "Backend APIs", "Android", "iOS consumers"],
+      "status": "Direct user confirmation on 2026-11-13. Exact individual implementation scope, platform ownership, experiment instrumentation, statistical analysis, tools and outcome metrics were not specified; do not infer them or claim iOS development.",
+      "sources": ["User clarification during Grafana Labs requisition 6256187004 CV preparation, 2026-11-13", "JobApplicationPilot/docs/history.md"]
+    },
+    {
+      "project": "PCAN vehicle diagnostics and CargoLift Android",
+      "context": "Volvo Group",
+      "evidence": "Career history records Victor architecting an Android library for PCAN vehicle diagnostics, shared across applications through Maven Local. The CargoLiftApp repository documents the Android app and PCAN device integration.",
+      "stack": ["Android", "Kotlin", "PCAN", "JUnit 5", "MockK", "Espresso"],
+      "status": "Work example documented in career history; do not imply a public Maven Central release or claim adoption metrics without confirmation.",
+      "sources": ["JobApplicationPilot/docs/history.md", "Work/Bar/PcanApp/README.md"]
+    },
+    {
+      "project": "B&M electricity-price platform",
+      "context": "Personal project",
+      "evidence": "The workspace includes a Kotlin/Ktor and PostgreSQL backend, Android app, Next.js web app, Docker infrastructure and an AI-assisted PDF price-extraction service. Project documentation describes extraction evaluation against a reviewed PDF corpus and a QA deployment.",
+      "stack": ["Kotlin", "Ktor", "PostgreSQL", "Android", "Jetpack Compose", "Next.js", "Python", "Docker", "Gemini"],
+      "status": "Multiple components are implemented; the price-extraction service is documented as deployed to QA, with production rollout pending in the source plan. Confirm Victor's exact individual contribution and customer usage before making stronger claims.",
+      "sources": ["Personal/Projects/BM/BmBackend/README.md", "Personal/Projects/BM/BmApp/AGENTS.md", "Personal/Projects/BM/ai-assistance-for-price-proposals.md"]
+    },
+    {
+      "project": "TruckAround radar and Bluetooth Mesh prototype",
+      "context": "Work project",
+      "evidence": "The project documents an Android app receiving live distance and presence readings from an Acconeer XM126 radar node through Bluetooth Mesh and a GATT proxy; its worklog reports an end-to-end working prototype.",
+      "stack": ["Android", "Kotlin", "Bluetooth Mesh", "BLE", "embedded firmware"],
+      "status": "Repository evidence supports a working prototype, not a production shipment. Confirm Victor's exact individual contribution before using first-person ownership claims.",
+      "sources": ["Work/Stonehill/README.md", "Work/Stonehill/Docs/MESH_STATUS_AND_WORKLOG.md"]
+    },
+    {
+      "project": "AVA AI Assistant",
+      "context": "Volvo Group",
+      "evidence": "Career history credits Victor with developing an internal assistant proof of concept using a React/TypeScript interface, Azure AD, n8n orchestration, a language model and MCP tools for internal data access.",
+      "stack": ["React", "TypeScript", "n8n", "MCP", "Azure AD"],
+      "status": "Proof of concept only; never describe as production-deployed.",
+      "sources": ["JobApplicationPilot/docs/history.md"]
+    }
   ],
   "experience": [
     {
