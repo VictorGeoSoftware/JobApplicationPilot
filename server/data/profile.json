@@ -18,19 +18,21 @@
     "Used Volvo Cars' in-house feature-flag and A/B-testing platform, spanning web frontend, backend services and iOS/Android apps consuming the backend API (confirmed 2026-11-13).",
     "Led Android architecture modernization with Jetpack Compose, modular design, and robust CI/CD.",
     "Delivered AI-assisted engineering workflows while maintaining strict quality and testing standards.",
-    "Developed the AVA AI Assistant from idea to proof of concept; it was not deployed to a production environment.",
+    "Built the AVA AI Assistant at Volvo Group (React/TypeScript chat UI with Azure AD, and a Kotlin/Koog AI agent using MCP tools and a REST API) and deployed it for internal use; it is not a large-scale or public production service.",
+    "Built and operate the B&M electricity-tariff comparison platform (Kotlin/Ktor backend, Android and Next.js apps, LLM price-extraction service with an evaluation gate, Docker/VPS deployment with CI/CD) used internally by about 200 users at a start-up.",
     "Completed one end-to-end Android integration of a provided TensorFlow model for camera-based road-sign recognition."
   ],
   "skills": [
     "Android", "Kotlin", "Java", "Jetpack Compose", "MVVM", "Clean Architecture", "Kotlin Multiplatform",
     "TensorFlow (Android integration)", "On-device ML integration", "Computer vision integration", "YOLO (project exposure)", "Google Cloud ML tooling (project exposure)",
     "Node.js", "JavaScript", "TypeScript", "React", "Next.js", "Vercel", ".NET", "Docker", "Solidity",
-    "TDD", "JUnit5", "MockK", "Espresso", "Cucumber", "Feature flags", "A/B testing (in-house platform at Volvo Cars)"
+    "TDD", "JUnit5", "MockK", "Espresso", "Cucumber", "Feature flags", "A/B testing (in-house platform at Volvo Cars)",
+    "Ktor", "PostgreSQL", "Koog (JetBrains AI agent framework)", "MCP", "BLE / Bluetooth Mesh", "Playwright"
   ],
   "skillsGapsAcknowledged": [
     "Java/Spring Boot not used hands-on since 2019 (recent backend: Kotlin + .NET) — always proactively frame transferability, see customResponses:kotlin_dotnet_to_java_transferability",
     "No professional Angular experience — position React/TS as recent and Angular as fast to pick up given framework fluency",
-    "Headline AI project (AVA) reached PoC, not production — pair it with production examples (Volvo Cars app, PCAN diagnostic library) and state measurable outcomes when possible",
+    "Headline AI project (AVA) is deployed for internal use only, with no public or large-scale production footprint and no recorded usage metrics — say \"deployed internally\", pair it with production examples (Volvo Cars app, PCAN diagnostic library) and state measurable outcomes when possible",
     "TensorFlow/on-device ML experience comes from one Android project integrating a provided model; do not imply repeated ML delivery or independent model training"
   ],
   "additionalExperience": [
@@ -50,15 +52,15 @@
       "context": "Volvo Group",
       "evidence": "Career history records Victor architecting an Android library for PCAN vehicle diagnostics, shared across applications through Maven Local. The CargoLiftApp repository documents the Android app and PCAN device integration.",
       "stack": ["Android", "Kotlin", "PCAN", "JUnit 5", "MockK", "Espresso"],
-      "status": "Work example documented in career history; do not imply a public Maven Central release or claim adoption metrics without confirmation.",
+      "status": "Confirmed 2026-12-02: PcanDataReceiver (~72 of 73 commits are Victor's) is published in the company internal developer portal (Backstage) so any other team can use it, and Victor owns most of PcanApp (~75 of 130 commits). Say \"published for reuse by other teams\"; do not claim specific consumers, a public Maven Central release or adoption metrics. The October claim of a dependency-inventory git hook is unverified: do not use it.",
       "sources": ["JobApplicationPilot/docs/history.md", "Work/Bar/PcanApp/README.md"]
     },
     {
       "project": "B&M electricity-price platform",
-      "context": "Personal project",
+      "context": "Personal project for a start-up client",
       "evidence": "The workspace includes a Kotlin/Ktor and PostgreSQL backend, Android app, Next.js web app, Docker infrastructure and an AI-assisted PDF price-extraction service. Project documentation describes extraction evaluation against a reviewed PDF corpus and a QA deployment.",
       "stack": ["Kotlin", "Ktor", "PostgreSQL", "Android", "Jetpack Compose", "Next.js", "Python", "Docker", "Gemini"],
-      "status": "Multiple components are implemented; the price-extraction service is documented as deployed to QA, with production rollout pending in the source plan. Confirm Victor's exact individual contribution and customer usage before making stronger claims.",
+      "status": "Confirmed 2026-12-02: internal use at a start-up by about 200 users in total; the Android app is on an internal testing channel only (not in the public Play Store). Victor is the main author across the repositories (backend ~189 commits (all name variants; shallow clone), most of BmApp, BmWeb, PowerAppWeb, the infrastructure and the price-extraction and bill-reading services; active through Nov 2026). Say \"internal rollout to about 200 users\"; do not name the client or suppliers externally or claim public-store availability, revenue or larger user counts.",
       "sources": ["Personal/Projects/BM/BmBackend/README.md", "Personal/Projects/BM/BmApp/AGENTS.md", "Personal/Projects/BM/ai-assistance-for-price-proposals.md"]
     },
     {
@@ -66,16 +68,40 @@
       "context": "Work project",
       "evidence": "The project documents an Android app receiving live distance and presence readings from an Acconeer XM126 radar node through Bluetooth Mesh and a GATT proxy; its worklog reports an end-to-end working prototype.",
       "stack": ["Android", "Kotlin", "Bluetooth Mesh", "BLE", "embedded firmware"],
-      "status": "Repository evidence supports a working prototype, not a production shipment. Confirm Victor's exact individual contribution before using first-person ownership claims.",
+      "status": "Working prototype, not a production shipment. Victor authored 10 of 20 commits (Jun 2026) with two colleagues: BLE reader, mesh data receiving, sensor client, firmware docs and setup manual. Use \"contributed\", not sole ownership. DI is manual (no Hilt).",
       "sources": ["Work/Stonehill/README.md", "Work/Stonehill/Docs/MESH_STATUS_AND_WORKLOG.md"]
     },
     {
       "project": "AVA AI Assistant",
       "context": "Volvo Group",
-      "evidence": "Career history credits Victor with developing an internal assistant proof of concept using a React/TypeScript interface, Azure AD, n8n orchestration, a language model and MCP tools for internal data access.",
-      "stack": ["React", "TypeScript", "n8n", "MCP", "Azure AD"],
-      "status": "Proof of concept only; never describe as production-deployed.",
-      "sources": ["JobApplicationPilot/docs/history.md"]
+      "evidence": "Career history credits Victor with developing an internal assistant using a React/TypeScript chat interface with Azure AD (MSAL), n8n orchestration, and a Kotlin AI agent (Koog framework) with a Ktor REST API, an Azure-hosted language model and an MCP client against a .NET MCP host. Victor is the sole author of the Kotlin agent (6 commits, 2025-11 to 2026-05) and the main author of the React UI.",
+      "stack": ["React", "TypeScript", "n8n", "MCP", "Azure AD", "Kotlin", "Koog", "Ktor"],
+      "status": "Confirmed 2026-12-02: deployed internally. Say \"deployed for internal use\"; never describe as public, large-scale or enterprise-wide production, and give no usage metrics (none recorded).",
+      "sources": ["JobApplicationPilot/docs/history.md", "JobApplicationPilot/docs/career-source.md"]
+    },
+    {
+      "project": "Availability Android app (fleet driver availability)",
+      "context": "Volvo Group",
+      "evidence": "Production Android app for drivers to report availability: Kotlin, Jetpack Compose, MVVM and Clean Architecture in a multi-module project, enterprise sign-in (MSAL) with a per-build redirect-hash generation script, token-refresh flow, push notifications and about 105 test files. Victor has about 300 of 488 commits (2025-01 to 2026-08). Victor also contributed about 34 of 413 commits to the companion .NET backend.",
+      "stack": ["Kotlin", "Jetpack Compose", "MVVM", "Clean Architecture", "MSAL", "Firebase Cloud Messaging", "ProGuard", ".NET (backend contributions)"],
+      "status": "Strong ownership of the Android app. Backend: contributor only; do not claim running the five-environment release train, and do not cite Robot Framework tests (not found in the repo). No adoption metrics recorded.",
+      "sources": ["JobApplicationPilot/docs/career-source.md"]
+    },
+    {
+      "project": "DataAct, VehicleAct and T3Act Android test apps",
+      "context": "Volvo Group",
+      "evidence": "Android apps that connect a phone to a vehicle telematics gateway over BLE with DTLS/CoAP and call service APIs (Kotlin, Compose, Hilt). Victor has about 72 of 133 commits in DataActApp and is sole author of VehicleActApp and T3ActApp, the latter built with a spec-driven, agent-assisted workflow.",
+      "stack": ["Kotlin", "Jetpack Compose", "Hilt", "BLE", "DTLS", "CoAP"],
+      "status": "Victor did NOT write the underlying DTLS-over-BLE library (0 commits); describe the role as app developer integrating it. Test/field apps, not shipped products.",
+      "sources": ["JobApplicationPilot/docs/career-source.md"]
+    },
+    {
+      "project": "Arbitrage trading suite (flash-loan bot, dashboard, assistant)",
+      "context": "Personal project",
+      "evidence": "Node.js/Hardhat/Solidity DEX arbitrage tooling across Ethereum, Polygon and Arbitrum with shadow and live execution modes, a Next.js dashboard, a pool-health assistant service and runbooks (Arbitrage-Bot ~279 commits, mostly Victor, 2025-08 to 2026-03). The bot started from course material and was extended with pair-specific flash-loan sizing.",
+      "stack": ["Node.js", "Solidity", "Hardhat", "ethers.js", "Next.js", "Jest"],
+      "status": "Shut down (confirmed 2026-12-02); describe in the past tense. No evidence of realised returns or assets managed: never claim profits or live-capital results.",
+      "sources": ["JobApplicationPilot/docs/career-source.md", "career-research.local/project-sources.md"]
     }
   ],
   "experience": [

@@ -29,13 +29,13 @@ The candidate is **Victor Palma Carrasco**, a Senior Software Engineer (10+ year
 **Core identity**
 - Android / Kotlin specialist at heart: Jetpack Compose, MVVM, Clean Architecture, Kotlin Multiplatform (KMP). Owned features in the Volvo Cars Android app (2M+ users).
 - Strong backend engineer: Kotlin/Ktor, Node.js/TypeScript, ASP.NET Core (.NET, C#), REST + WebSocket, PostgreSQL, SQLite + Exposed, OAuth 2.0 / Azure AD (MSAL), Docker.
-- Applied AI proof-of-concept delivery: MCP servers, Koog AI Agent framework (JetBrains), n8n automation, GPT-4o / Qwen3, conversation memory, and LLM tool orchestration. Took the AVA AI Assistant from idea to proof of concept in under 3 months; it was not deployed to production. No verified hands-on RAG, model-serving, inference-optimization, or GPU-management experience.
+- Applied AI delivery (deployed for internal use, not large-scale production): MCP servers, Koog AI Agent framework (JetBrains), n8n automation, GPT-4o / Qwen3, conversation memory, and LLM tool orchestration. Took the AVA AI Assistant from idea to an internally deployed service in a short time (Kotlin/Koog agent with MCP tools and REST API plus a React/TypeScript chat UI); deployed internally only, with no public or large-scale production use and no recorded usage metrics. No verified hands-on RAG, model-serving, inference-optimization, or GPU-management experience.
 - Full-stack web: React, Next.js 15, TypeScript, Tailwind, shadcn/ui.
 - Web3/DeFi: Solidity, Ethers.js, Hardhat, Foundry, Arbitrum One.
 
 **Self-assessed strength levels (use for ranking and coaching)**
 - **Deep / proven:** Android + Kotlin, Kotlin/Ktor backend.
-- **Solid / proof of concept:** .NET / C# integration, applied AI integration (MCP, Koog, LLM agents, conversation memory, and tool orchestration).
+- **Solid / internally deployed:** .NET / C# integration, applied AI integration (MCP, Koog, LLM agents, conversation memory, and tool orchestration).
 - **AI-assisted / growing:** Python and TypeScript — used heavily but largely with AI-agent assistance; these are areas to deliberately strengthen.
 
 **Career reorientation goals (in priority order)**
